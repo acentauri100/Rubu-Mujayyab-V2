@@ -1,0 +1,6 @@
+PASS: navigation, playback and chapter seek for all 5 videos, PDF routes, 390px layouts, Studio modules, no JS errors.
+['arah-kiblat', 298, 20, 'AAC', 'PASS: metadata, play/seek, PDF, links']
+['waktu-salat', 288, 18, 'AAC', 'PASS: metadata, play/seek, PDF, links']
+['rashdul-kiblat', 235, 15, 'AAC', 'PASS: metadata, play/seek, PDF, links']
+['awal-bulan', 221, 14, 'AAC', 'PASS: metadata, play/seek, PDF, links']
+['gerhana', 245, 15, 'AAC', 'PASS: metadata, play/seek, PDF, links']

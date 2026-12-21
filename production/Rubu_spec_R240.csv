@@ -1,0 +1,13 @@
+Parameter,Nilai,Unit
+"Radius grid (R)","240","mm"
+"Radius busur terluar","270","mm"
+"Radius kontur","274","mm"
+"Panjang sisi papan (bounding)","292","mm"
+"Jarak 1 unit skala","4","mm"
+"Jarak 1° pada R","4.1887902047863905","mm"
+"Jarak garis sudut 0.5°","2.1031217486531673","mm"
+"Radius busur deklinasi","95.5076715138265","mm"
+"Jarak antar tab","212","mm"
+"Lubang pusat nominal","1.4","mm"
+"Benang saran","0.4","mm"
+"Galat jika meleset 0,5 mm (ideal)","0.11936603462520555","°"

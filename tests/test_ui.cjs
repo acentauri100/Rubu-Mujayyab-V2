@@ -1,0 +1,15 @@
+const fs=require('fs'),assert=require('node:assert/strict'),path=require('path'),{JSDOM,VirtualConsole}=require(process.env.JSDOM_PATH||'jsdom');
+const errors=[],vc=new VirtualConsole();vc.on('jsdomError',e=>errors.push(e.message));
+const dom=new JSDOM(fs.readFileSync(path.join(__dirname,'../index.html'),'utf8'),{runScripts:'dangerously',pretendToBeVisual:true,virtualConsole:vc,beforeParse(w){w.matchMedia=()=>({matches:true});w.HTMLElement.prototype.scrollIntoView=function(){};w.URL.createObjectURL=()=> 'blob:test';w.URL.revokeObjectURL=()=>{};w.structuredClone=structuredClone;w.HTMLAnchorElement.prototype.click=function(){w.__download=this.download};w.HTMLElement.prototype.scrollIntoView=function(){};}});
+const d=dom.window.document,$=id=>d.getElementById(id),click=(s)=>d.querySelector(s).click(),change=(id,v,event='change')=>{$(id).value=v;$(id).dispatchEvent(new dom.window.Event(event,{bubbles:true}))};
+assert(!$('moduleCSV').disabled,$('resultNote').textContent);assert($('results').textContent.includes('Sumbu X (sinus)'));
+click('[data-module="qibla"]');assert($('resultValue').textContent.startsWith('294°30′'),$('resultValue').textContent);
+click('[data-module="rashdul"]');assert(!$('moduleCSV').disabled,$('resultNote').textContent);change('date','2019-02-03');assert($('moduleCSV').disabled);$('calculate').click();assert($('results').textContent.includes('10:16'));
+click('[data-module="prayer"]');change('date','2026-12-20');$('calculate').click();assert($('eventTable').textContent.includes('05:19:45'),$('eventTable').textContent);assert(!$('moduleCSV').disabled);
+click('[data-module="hilal"]');$('exampleHilal').click();assert($('resultValue').textContent.includes('1°28′'),$('resultNote').textContent);
+click('[data-module="eclipse"]');$('exampleSolar').click();assert($('resultValue').textContent.includes('Total'),$('resultNote').textContent);$('exampleLunar').click();assert($('resultValue').textContent==='Total',$('resultNote').textContent);
+change('country','NO');assert($('cityList').options.length);change('preset','360');assert($('specs').textContent.includes('360'));change('palette','navy');assert($('preview').innerHTML.includes('#102a43'));change('minor','.25','input');assert($('designStatus').textContent.includes('360'));
+click('[data-view="front"]');assert(!$('preview').innerHTML.includes('SIM_THREAD'));click('[data-view="assembly"]');assert($('preview').innerHTML.includes('SIM_THREAD'));click('#steps button');assert($('preview').innerHTML.includes('SIM_THREAD'));
+$('frontSVG').click();assert.equal(dom.window.__download,'Rubu_front_R360.svg');$('moduleCSV').click();assert(dom.window.__download.endsWith('.csv'));$('saveJSON').click();assert(dom.window.__download.endsWith('.json'));assert.deepEqual(errors,[]);
+console.log('PASS: DOM 6 tab, contoh, peringatan hasil basi, tanggal, zona/country, preset, palet, divisi, langkah, simulasi, unduhan SVG/CSV/JSON. JSDOM bukan browser visual.');
+dom.window.close();
