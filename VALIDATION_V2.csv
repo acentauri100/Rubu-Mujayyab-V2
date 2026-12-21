@@ -1,0 +1,11 @@
+Area,Test,Status,Notes
+Algoritma,Checksum math.js dan ephemeris.js terhadap V1,PASS,Identik byte-for-byte
+Numerik,Regresi engine V1,PASS,Semarang dan kasus polar DST gerhana
+Simulasi,103 target dan 224 perkalian,PASS,Geometri readout termasuk kuadran negatif
+SVG,21 lembar kalibrasi,PASS,100mm X/Y dan tanpa overlay
+PDF,3 halaman render Poppler,PASS,Inspeksi visual
+UI,DOM regresi,PASS,JSDOM
+Fisik,Prototipe dan cetak,NOT RUN,Perlu penggaris dan alat nyata
+CorelDRAW,Impor aktual,NOT RUN,SVG standar bukan CDR asli
+Android,Perangkat fisik GPS,NOT RUN,Viewport ponsel browser bukan perangkat nyata
+UI,Animasi Chromium desktop dan mobile viewport,PASS,Interpolasi aktual dan semua contoh

@@ -1,0 +1,16 @@
+id,komponen,metode,sumber,kelas,catatan
+G01,Grid jaib, R/60 dan x=m sin alpha ; y=m cos alpha,Alat Peraga Rujab dan KRM Bab I-IV,geometri,1 unit SVG=1 mm
+G02,Tajib dan mail,Dua setengah lingkaran diameter R ; radius mail R sin epsilon,KRM Bab I-IV,rekonstruksi geometri,bukan tiruan aset asli
+G03,Qaus Asar A1/A2,r=R sin h0 ; alpha=atan[1/(k+cot h0)],KRM Bab V-XIII dan geometri bayangan,adaptasi modern,bukan kurva historis identik
+G04,Qamah 7/12,x=qamah ; y=qamah cot h,KRM Bab I-V,rekonstruksi geometri,potong hanya dalam grid
+Q01,Arah kiblat,atan2(E N) ; E=cos(phiK)sin(Dlon) ; N=cos(phi)sin(phiK)-sin(phi)cos(phiK)cos(Dlon),KRM Bab X ; Fadhilah Indraswati 2020 hlm 76-77,segitiga bola adaptasi,perlu utara sejati
+R01,Rashdul,a sin H+b cos H=c ; evaluasi dua cabang,Fadhilah Indraswati 2020 hlm 77-83,adaptasi delta tetap,gunakan istiwa dan koreksi jam
+R02,Rashdul DE421,akar proyeksi E cos B-N sin B,geometri vektor dan DE421,modern,saring h positif dan arah bayangan
+P01,Shalat,c H=(sin h-sin phi sin delta)/(cos phi cos delta),Zaki dkk 2014 ; Ardliansyah 2015 ; Fahamsyah dkk 2023,segitiga bola,kolom delta tetap
+P02,Shalat DE421,akar altitude lokal ; transit HA=0,DE421 dan USNO RST,modern,ufuk -0.8333 derajat dengan dip ideal ; Asar delta saat transit ; no polar fallback
+H01,Hilal, sunset lokal ; posisi vektor toposentris dan elongasi,Musliatin dkk 2026 hlm 118-119 ; DE421,modern,tidak memutus visibilitas
+H02,Ijtimak,akar sin beda bujur ; mean obliquity,DE421 dan trig ekliptika,aproksimasi,ekuator-of-date ke ekliptika rata
+E01,Mail Asyir I,asin(sin A1 sin Obl),Setiadi 2012 Bab IV 98-105,latihan klasik,bukan algoritma kontak lengkap
+E02,Gerhana Matahari,lokal akar d-(rS+rM) dan d-abs(rS-rM),DE421 ; geometri dua disk,modern,abaikan topografi limb dan kondisi horizon nyata
+E03,Gerhana Bulan,kerucut umbra/penumbra dan persilangan disk,DE421 ; geometri bayangan,modern,parameter radius efektif Bumi default 1.01
+D01,Ephemeris,v apparent-of-date+GAST dari DE421 via Skyfield ; cubics + WGS84,JPL DE421,modern,2000-2050 ; 6 jam

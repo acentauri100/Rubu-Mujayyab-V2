@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rubu’ Mujayyab Studio V3 Final | SamawatLab</title><style>/*CSS*/</style></head>
+<body>
+<header>
+<div class="brand"><span class="mark">◔</span> SAMAWATLAB <span class="version">V3 Final</span></div><h1>Rubu’ Mujayyab Studio</h1><p>Kuadran sinus 60 · belajar langkah demi langkah · master vektor 1:1</p><div class="credit">Created by Muhammad Thoyfur · Pengembangan SamawatLab</div><a class="header-tutorial" href="tutorials/index.html">Buka pusat tutorial V3 Final →</a>
+</header>
+<nav class="module-nav" aria-label="Modul kegunaan">
+<a class="tutorial-link" href="tutorials/index.html">Video &amp; modul PDF</a>
+<button data-module="basic" class="active">Dasar alat</button><button data-module="qibla">Arah kiblat</button><button data-module="rashdul">Bayangan kiblat</button><button data-module="prayer">Waktu sholat</button><button data-module="hilal">Hilal</button><button data-module="eclipse">Gerhana</button>
+</nav>
+<main>
+<aside>
+<section class="panel" id="inputPanel">
+<h2>Lokasi & tanggal</h2>
+<label>Negara / wilayah <select id="country"><option value="">Seluruh dunia</option></select></label>
+<label>Cari kota <input id="citySearch" placeholder="Semarang, Makkah, London…"></label>
+<select id="cityList" size="4" aria-label="Hasil pencarian kota"></select>
+<div class="actions"><button class="secondary" id="useCity">Gunakan kota</button><button class="secondary" id="gps">GPS</button></div>
+<label>Nama lokasi <input id="location" value="Semarang, Indonesia"></label>
+<div class="pair"><label>Lintang (DMS) <input id="lat" value="6°59′33″ LS"></label><label>Bujur (DMS) <input id="lon" value="110°25′21″ BT"></label></div>
+<div class="pair"><label>Tanggal lokal <input type="date" id="date" value="2026-12-20" min="2000-01-01" max="2050-12-31"></label><label>Elevasi (m) <input type="number" id="elev" value="0" min="0" max="6000"></label></div>
+<label>Zona waktu <select id="tzMode"><option value="iana">IANA (DST otomatis)</option><option value="fixed">UTC offset manual</option></select></label>
+<label id="tzBadge">Zona IANA <input id="tz" value="Asia/Jakarta"></label><label id="offsetBadge" hidden>UTC offset (jam) <input type="number" id="offset" value="7" min="-14" max="14" step=".25"></label>
+<p class="small" id="locationStatus">Preset koordinat contoh penelitian Semarang, bukan GPS Anda.</p>
+</section>
+<section class="panel">
+<h2>Parameter modul</h2>
+<div data-param="basic">
+<div class="pair"><label>Sudut pertama α (°) <input type="number" id="a" value="30" min="0" max="90" step=".01"></label><label>Sudut kedua β (°) <input type="number" id="b" value="60" min="0" max="90" step=".01"></label></div>
+<label>Posisi bujur Matahari pada ekliptika λ (°) <input type="number" id="lambda" min="0" max="360" value="40" step=".01"></label>
+<label>Jarak penanda awal (0–60)<input type="number" id="basicMarker" value="60" min="0" max="60" step=".01"></label>
+</div>
+<div data-param="qibla rashdul" hidden><div class="pair"><label>Lintang Kakbah <input id="klat" value="21°25′20,95″ LU"></label><label>Bujur Kakbah <input id="klon" value="39°49′34,34″ BT"></label></div></div>
+<div data-param="rashdul" hidden><label>Tinggi tongkat bayangan (mm) <input type="number" id="gnomon" value="100" min="10" max="2000"></label></div>
+<div data-param="prayer rashdul" hidden><label>Sumber deklinasi hitung kuadran <select id="decMode"><option value="de421">DE421 saat tengah hari</option><option value="manual">Masukkan sendiri / perkiraan</option></select></label><label id="decLabel" hidden>Deklinasi manual (DMS / derajat) <input id="dec" value="-20"></label></div>
+<div data-param="prayer" hidden>
+<div class="pair"><label>Subuh (°) <input type="number" id="fajr" value="-20" min="-30" max="-5" step=".1"></label><label>Isya (°) <input type="number" id="isha" value="-18" min="-30" max="-5" step=".1"></label></div>
+<label>Asar (tambahan bayangan) <select id="asr"><option value="1">1 × tongkat</option><option value="2">2 × tongkat</option></select></label>
+<label>Pilih langkah waktu <select id="event"><option>Subuh</option><option>Terbit</option><option>Zuhur</option><option>Asar</option><option>Maghrib</option><option>Isya</option></select></label>
+<details><summary>Tambahan menit pengaman</summary><div class="ihtiyat"><label>Subuh<input type="number" id="iSubuh" value="2" min="-30" max="30"></label><label>Zuhur<input type="number" id="iZuhur" value="2" min="-30" max="30"></label><label>Asar<input type="number" id="iAsar" value="2" min="-30" max="30"></label><label>Maghrib<input type="number" id="iMaghrib" value="2" min="-30" max="30"></label><label>Isya<input type="number" id="iIsya" value="2" min="-30" max="30"></label></div><p class="small">Terbit tanpa tambahan menit. Nilai default contoh, bukan jadwal resmi.</p></details>
+</div>
+<div data-param="hilal" hidden><p class="small">Posisi dihitung saat Matahari terbenam lokal. Tidak menilai terlihat/tidaknya hilal secara otomatis.</p><button class="secondary" id="exampleHilal">Contoh 19 Mar 2026 · Semarang</button></div>
+<div data-param="eclipse" hidden><label>Jenis gerhana <select id="eclipse"><option value="solar">Matahari (lokal)</option><option value="lunar">Bulan (global + tinggi lokal)</option></select></label><button class="secondary" id="exampleSolar">Contoh Dallas · 8 Apr 2024</button><button class="secondary" id="exampleLunar">Contoh Dallas · 13 Mar 2025</button>
+<label>Radius bayangan Bumi (faktor koreksi) <input id="atmos" type="number" min="1" max="1.04" step=".001" value="1.01"></label>
+<div class="pair"><label>Sudut latihan A1 (°) <input id="A1" type="number" value="30" min="0" max="360" step=".01"></label><label>Kemiringan sumbu (°) <input id="obl" type="number" value="23.45" min="22" max="25" step=".01"></label></div><p class="small">A1 dan kemiringan sumbu Bumi untuk latihan perkalian sudut, bukan penentu kontak DE421.</p></div>
+<button class="primary full" id="calculate">Hitung modul</button><p class="small" id="computeStatus" role="status"></p>
+</section>
+<section class="panel">
+<h2>Ukuran & desain</h2>
+<label>Preset radius grid <select id="preset"><option value="180">180 mm · ringkas</option><option value="240" selected>240 mm · standar Rujab</option><option value="300">300 mm · detail</option><option value="360">360 mm · kelas/lab</option><option value="custom">Kustom</option></select></label>
+<div class="pair"><label>R grid (mm)<input id="R" type="number" min="150" max="400" value="240"></label><label>Divisi busur<select id="minor"><option value="1">1°</option><option value=".5" selected>30′</option><option value=".25">15′</option></select></label></div>
+<label>Palet <select id="palette"><option value="paper">Gading · kontras siang</option><option value="white">Putih · hitam biru</option><option value="lemon">Kuning pucat</option><option value="navy">Navy · terang</option><option value="mono">Monokrom</option><option value="custom">Kustom</option></select></label>
+<div id="colors" class="colors"></div>
+<div class="pair"><label>Font <select id="font"><option>Arial</option><option>Georgia</option><option>Verdana</option><option>Tahoma</option><option>Courier New</option><option>Liberation Sans</option></select></label><label>Ukuran label (mm) <input type="number" id="size" value="3.5" min="2.3" max="5" step=".1"></label></div>
+<div class="pair"><label>Garis minor (mm)<input id="stroke" type="number" value=".16" min=".08" max=".5" step=".01"></label><label>Garis mayor (mm)<input id="major" type="number" value=".30" min=".12" max=".9" step=".01"></label></div>
+<label class="check"><input id="bold" type="checkbox" checked> Tebalkan angka busur</label>
+<label>Kemiringan sumbu Bumi ε (°)<input id="eps" type="number" min="22" max="25" step=".001" value="23.45"></label>
+<div class="checks" id="layers"></div>
+<button class="secondary" id="resetDesign">Reset desain</button>
+</section>
+</aside>
+<div class="maincol">
+<section class="panel hero">
+<div class="headrow"><div><h2>Instrumen & simulasi</h2><p class="small">Sudut 0° pada sumbu Y (ke bawah), 90° pada sumbu X (ke kanan).</p></div><div class="switch"><button data-view="assembly" class="active">Simulasi</button><button data-view="front">Depan</button><button data-view="back">Belakang</button><button data-view="sights">Tab pengamatan</button><button data-view="sheet">Lembar 1:1</button></div></div>
+<div class="lesson-toolbar"><button id="exampleBtn" class="primary">Muat contoh</button><button id="jumpInputs" class="secondary">Ubah lokasi / parameter</button><label id="lessonEventWrap" hidden>Waktu yang dipelajari <select id="lessonEvent"><option>Subuh</option><option>Terbit</option><option>Zuhur</option><option>Asar</option><option>Maghrib</option><option>Isya</option></select></label></div>
+<div class="lesson-layout">
+<div id="lessonCard" class="lesson-card" aria-label="Panduan praktik">
+<div class="lesson-top"><span id="lessonProgress">Langkah 1</span><span id="lessonKind">Kenali alat</span></div>
+<progress id="lessonBar" max="1" value="0"></progress>
+<h3 id="lessonTitle">—</h3><p id="lessonBody">Pilih contoh atau hitung modul.</p>
+<div id="lessonRead" class="lesson-read" aria-live="polite"></div>
+<div class="lesson-controls"><button id="prevStep" class="secondary" aria-label="Langkah sebelumnya">← Sebelumnya</button><button id="nextStep" class="primary">Berikutnya →</button><button id="playSteps" class="secondary">▶ Putar otomatis</button><button id="restartStep" class="secondary">↻ Ulang</button></div>
+<label>Kecepatan animasi <select id="lessonSpeed"><option value="1">Normal</option><option value="1.5">Lambat</option><option value=".65">Cepat</option></select></label>
+<div class="small" id="lessonStatus" role="status"></div>
+</div>
+<div class="diagram-wrap"><div id="preview"></div><div class="diagram-key"><span><b class="key-origin">⊙</b> Pusat benang</span><span><b>○</b> Penanda 1</span><span><b>●</b> Penanda 2 (kecil) / bandul (besar di ujung)</span><span>┄ Garis baca ke X/Y</span></div></div>
+</div>
+<div class="slider-grid">
+<label>Sudut benang <span id="angleOut"></span><input id="angle" type="range" min="0" max="90" step=".01" value="30"></label>
+<label>Penanda 1 (0–60) <span id="muriOut"></span><input id="muri" type="range" min="0" max="60" step=".01" value="60"></label>
+<label>Penanda 2 (0–60) <span id="muri2Out"></span><input id="muri2" type="range" min="0" max="60" step=".01" value="30"></label>
+</div>
+<div class="readings" id="readings"></div><p class="small">Pada pengukuran tinggi nyata, papan dimiringkan sementara bandul menggantung oleh gravitasi. Di sini papan tetap agar pergerakan relatif benang mudah dilihat. Garis proyeksi berwarna dan angka panel hanya bantuan belajar digital, tidak ikut dicetak.</p>
+<div class="legend"><span><i style="background:#174a8b"></i>Dua setengah lingkaran</span><span><i style="background:#ab222b"></i>Busur deklinasi</span><span><i style="background:#14744a"></i>Kurva Asar 1× / 2×</span><span><i style="background:#714c12"></i>Garis rasio bayangan 7/12</span></div>
+<p class="small" id="designStatus">Master tidak memuat benang virtual. Satuan desain SVG = 1 mm; jarak satu angka skala = R/60.</p>
+</section>
+<section class="panel" id="moduleResult">
+<div class="resulthead"><div><div class="kicker" id="resultTitle">Dasar alat</div><div id="resultValue" class="bigvalue">—</div></div><button class="secondary" id="moduleCSV">CSV hasil & langkah</button></div>
+<div id="resultNote" class="callout"></div><div id="supplement"></div>
+<div class="tablewrap"><table id="results"></table></div>
+<div id="eventTable" class="tablewrap"></div>
+<h2>Daftar seluruh langkah</h2>
+<p class="small">Klik langkah untuk mengulang animasi. Catat tanda negatif pada kertas; papan hanya memuat 0–90° dan angka positif.</p>
+<div id="steps"></div>
+</section>
+<section class="panel">
+<h2>Spesifikasi alat & ekspor produksi</h2>
+<div id="specs" class="tablewrap"></div><p class="callout">Rekomendasi R = 240 mm; gunakan papan kaku rata (misalnya akrilik 3 mm atau plywood 4–5 mm), benang nilon halus ±0,4 mm, dua penanda geser dan bandul ±15–25 g. Ini ukuran awal desain; uji kekakuan, gesekan pivot, kesikuan, dan kalibrasi nyata.</p>
+<div class="actions"><button id="frontSVG">Depan SVG</button><button id="backSVG">Belakang SVG</button><button id="sightSVG">Tab pengamatan SVG</button><button id="printFront">Lembar depan 1:1</button><button id="printBack">Lembar belakang 1:1</button><button id="printSight">Lembar tab 1:1</button><button id="specCSV">CSV spesifikasi</button><button class="secondary" id="saveJSON">Pengaturan JSON</button><button class="secondary" id="loadJSON">Muat JSON</button><input id="jsonFile" type="file" accept=".json" hidden></div>
+<p class="small">Impor SVG ke CorelDRAW, periksa garis 100 mm X dan Y; cetak Actual size 100%, jangan Fit to Page. Radius 240 mm memerlukan lembar besar. Simpan master teks editable; font menggunakan font perangkat. Tidak membuat CDR native.</p>
+</section>
+<section class="panel">
+<details><summary>Sumber penelitian & algoritma</summary>
+<ol class="references">
+<li>Rizkiyan Hadi (pengunggah), <a href="https://id.scribd.com/document/544301970/Alat-Peraga-Rujab" target="_blank" rel="noopener">Alat Peraga Rujab</a>: grid 60, contoh radius dalam 240 mm/luar 270 mm, busur, benang dan bandul.</li>
+<li>Kajian Rubu’ MDU Darul Ulum, <em>Al-Irsyād fī Ḥall Taqrīb al-Maqṣad</em>, 2017 (Panduan_Rubu.docx), Bab I–V, X–XIII: nama bagian, bayangan, deklinasi, perhitungan sholat, kiblat, waktu Matahari.</li>
+<li>Lutfi Nur Fadhilah & Indraswati, <em>Rubu’ Mujayyab sebagai Alat Hisab Rashdul Kiblat</em>, AHKAM 8(1), 2020, 63–88, khusus 72–83: konstruksi dan langkah rashdul, pembandingan.</li>
+<li>Nurul Huda Ahmad Zaki dkk., <em>Penentuan Waktu Solat Subuh Menggunakan Rubu’ Mujayyab di Malaysia</em>, Jurnal Fiqh 11, 2014, 97–118, khusus 102–109: sudut waktu Subuh dan koreksi waktu.</li>
+<li>Moelki Fahmi Ardliansyah, <em>Kajian Perangkat Hisab Rukyat Nusantara (Rubu’ Mujayyab dan Astrolabe dalam Hisab Awal Waktu Salat)</em>, Jurnal Bimas Islam 8(1), 2015, khusus hlm. 7–15: bagian, mekanisme hisab dan shalat.</li>
+<li>M. Vicky Fahamsyah dkk., <em>Matematika Falak: Konsep Matematika dalam Penentuan Waktu Shalat Fardhu</em>, Numbers 1(3), 2023, 23–31: transformasi hisab ephemeris.</li>
+<li>Musliatin, M. N. R. Mawaddati & A. A. R. Syam, <em>Sejarah Rubu’ Mujayyab dalam Ilmu Falak</em>, The Moon 1(3), 2026, 112–121, khusus 118–119: fungsi hisab dan rukyat hilal.</li>
+<li>Yadi Setiadi, <em>Akurasi Perhitungan Terjadinya Gerhana dengan Rubu’ al-Mujayyab</em>, IAIN Walisongo 2012, Bab IV hlm. 98–105 (dokumen pengguna): perkalian, pembagian, kurva sinus, contoh MA1.</li>
+<li>JPL DE421 (kernel BSP, diolah dengan Skyfield), 74.537 titik sampel 6 jam, vektor geosentris apparent-of-date dan GAST; interpolasi kubik dan paralaks WGS84. Interval penggunaan 2000–2050. <a href="https://naif.jpl.nasa.gov/" target="_blank" rel="noopener">NAIF JPL</a> · <a href="https://aa.usno.navy.mil/faq/RST_defs" target="_blank" rel="noopener">USNO definisi terbit/terbenam</a>.</li>
+<li>Rujukan validasi gerhana: <a href="https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/where-when/" target="_blank" rel="noopener">NASA Dallas 8 April 2024</a> dan <a href="https://eclipse.gsfc.nasa.gov/LEplot/LEplot2001/LE2025Mar14T.pdf" target="_blank" rel="noopener">NASA 14 Maret 2025</a>.</li>
+<li>Katalog kota: GeoNames, CC BY 4.0, snapshot 16 Desember 2026 + titik rujukan SamawatLab; 34.309 lokasi. <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</li>
+</ol><p class="callout">Model fisik ini adalah adaptasi original: grid, dua setengah lingkaran dan busur deklinasi berdasarkan geometri, skala bayangan 7/12 dan kurva Asar adaptasi dijelaskan di modul. Bukan salinan naskah atau rekonstruksi persis setiap garis historis. Mesin DE421 tidak mengubah batas ketelitian alat analog. Data kontak gerhana bersifat pendekatan edukasi, bukan data astronomi resmi atau rekomendasi observasi Matahari.</p></details>
+</section>
+</div>
+</main><footer>SamawatLab · Rubu’ Mujayyab Studio V3 Final · Prototipe desain digital</footer>
+<script>/*SCRIPTS*/</script>
+</body></html>
