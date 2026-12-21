@@ -1,0 +1,48 @@
+NASKAH VOICE-OVER SAMAWATLAB – RUBU MUJAYYAB V3
+Awal Bulan Hijriah
+Semarang · 19 Maret 2026 · WIB · contoh hisab posisi saat terbenam
+Durasi: 03:41 | 14 adegan
+
+Rekam bagian per adegan. Hanya baca paragraf narasi. Angka detail tersedia pada gambar dan PDF. Sisakan jeda jika selesai lebih awal.
+
+01. [00:00–00:17] Apa yang dapat diukur rubu’? (17 detik)
+Dalam pembelajaran awal bulan, rubu membantu mengukur tinggi Bulan dan memperagakan perhitungan sudut. Penetapan awal bulan tidak cukup hanya dari alat ini. Kita gunakan data posisi astronomi sebagai contoh.
+
+02. [00:17–00:34] Konjungsi atau ijtimak (17 detik)
+Konjungsi adalah saat bujur ekliptika Bulan dan Matahari hampir sama. Program mencarinya dari data DE empat dua satu. Dalam contoh ini terjadi sekitar pukul delapan dua puluh tiga pagi.
+
+03. [00:34–00:51] Temukan waktu Matahari terbenam (17 detik)
+Cari dahulu waktu Matahari terbenam. Program mencari tinggi pusat Matahari yang mencapai batas ufuk ideal. Posisi Bulan kemudian diambil pada waktu yang sama, bukan pada saat konjungsi.
+
+04. [00:51–01:08] Posisi Matahari dan Bulan (17 detik)
+Pada saat terbenam, catat tinggi serta azimut Matahari dan Bulan. Azimut menyatakan arah mendatar, sementara tinggi menyatakan sudut terhadap cakrawala. Selisih arah keduanya sekitar empat koma lima derajat.
+
+05. [01:08–01:24] Praktik membaca tinggi Bulan (16 detik)
+Jika Bulan terlihat setelah Matahari terbenam, tegakkan rubu, arahkan sisi bidik ke Bulan, dan tunggu bandul tenang. Bacaan tinggi contoh sekitar satu koma lima derajat.
+
+06. [01:24–01:40] Mengapa elongasi bukan selisih tinggi? (16 detik)
+Elongasi merupakan jarak sudut antara dua arah di langit. Jangan hanya mengurangi tinggi Bulan dan Matahari. Karena azimutnya berbeda, kita harus memperhitungkan kedua sudut tersebut.
+
+07. [01:40–01:54] Elongasi: faktor tinggi Matahari (14 detik)
+Kita bentuk bagian pertama rumus elongasi. Baca sinus tinggi Matahari. Karena tinggi pusat Matahari negatif saat terbenam, catat tanda minus.
+
+08. [01:54–02:09] Elongasi: kalikan sinus tinggi Bulan (15 detik)
+Geser penanda ke hasil tadi, lalu arahkan benang ke tinggi Bulan. Perkaliannya sangat kecil, sehingga pembacaan fisik terbatas. Simpan angka digital sebagai pembanding.
+
+09. [02:09–02:23] Elongasi: kosinus tinggi Matahari (14 detik)
+Untuk bagian kedua, kembalikan penanda ke enam puluh dan gunakan sudut pelengkap tinggi Matahari. Ini menghasilkan faktor kosinus pertama.
+
+10. [02:23–02:37] Elongasi: kalikan kosinus tinggi Bulan (14 detik)
+Geser penanda ke panjang hasil sebelumnya. Kalikan dengan kosinus tinggi Bulan menggunakan sudut pelengkapnya. Hasil tetap mendekati enam puluh.
+
+11. [02:37–02:51] Elongasi: kalikan kosinus selisih azimut (14 detik)
+Pindahkan penanda sekali lagi. Putar ke sudut pelengkap selisih azimut. Ini menyelesaikan bagian kedua perhitungan elongasi.
+
+12. [02:51–03:07] Gabungkan dan baca elongasi (16 detik)
+Jumlahkan kedua bagian dan bagi enam puluh. Dari kosinus yang hampir satu, baca sudutnya pada busur. Elongasi contoh sekitar lima koma nol tujuh derajat.
+
+13. [03:07–03:24] Umur Bulan dan selang terbenam (17 detik)
+Hitung umur Bulan dari selisih waktu terbenam Matahari dan konjungsi. Selang terbenam berasal dari waktu terbenam Bulan dikurangi Matahari. Pada contoh ini sekitar sembilan koma enam menit.
+
+14. [03:24–03:41] Kesimpulan hisab awal bulan (17 detik)
+Kita sekarang memiliki tinggi, elongasi, umur, serta selang terbenam. Semua itu adalah data kajian hilal. Penampakan nyata dan penetapan awal bulan membutuhkan kriteria serta kewenangan yang sesuai.

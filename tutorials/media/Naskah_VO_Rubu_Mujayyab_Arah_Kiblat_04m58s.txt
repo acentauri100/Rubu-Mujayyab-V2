@@ -1,0 +1,75 @@
+NASKAH VOICE-OVER SAMAWATLAB
+RUBU MUJAYYAB V2 — MENENTUKAN ARAH KIBLAT SEMARANG
+Durasi video: 04:58 | 20 adegan | Bahasa Indonesia
+
+CARA REKAM
+• Baca hanya paragraf narasinya, bukan nomor, judul, atau timecode.
+• Rekam tiap adegan sebagai potongan terpisah dan mulai pada waktu yang tercantum.
+• Tempo tenang dan jelas; rata-rata sekitar 110–130 kata/menit, angka dibaca perlahan.
+• Sisakan jeda di akhir setiap adegan bila kalimat selesai lebih awal. Jangan menyeberang ke adegan berikutnya.
+• Angka desimal yang panjang diucapkan seperlunya; layar menunjukkan hasil lebih detail.
+• Lafalkan “Rubu Mujayyab” sebagai “rubu mujayyab”. X dibaca “eks”, Y “ye”, E “e”, N “en”.
+• Narasi ditaksir menurut jumlah kata; durasi rekaman aktual bergantung pada artikulasi.
+
+
+01. [00:00 – 00:10]  PEMBUKA (10 detik)
+Mengapa arah kiblat Semarang sekitar dua ratus sembilan puluh empat koma lima derajat? Mari kita buktikan dengan Rubu Mujayyab.
+
+02. [00:10 – 00:25]  KENALI ALAT (15 detik)
+Perhatikan titik pusat di sudut kiri atas. Benang merah membawa penanda geser dan bandul. Skala X berada di atas, skala Y di kiri. Busur mengukur sudut.
+
+03. [00:25 – 00:39]  SINUS TIGA PULUH DERAJAT (14 detik)
+Putar benang ke tiga puluh derajat, dengan penanda di angka enam puluh. Tarik garis ke atas. X bernilai tiga puluh. Dibagi enam puluh, hasilnya nol koma lima.
+
+04. [00:39 – 00:51]  KOSINUS TIGA PULUH DERAJAT (12 detik)
+Baca Y di kiri tanpa mengubah benang. Lima puluh satu koma sembilan enam dua. Bagi enam puluh. Itulah nilai kosinus.
+
+05. [00:51 – 01:05]  SUDUT PELENGKAP (14 detik)
+Jika ingin membaca kosinus dari skala X saja, gunakan sudut pelengkap. Sembilan puluh dikurangi tiga puluh adalah enam puluh derajat. Putar benang. Hasilnya tetap sama.
+
+06. [01:05 – 01:22]  KOORDINAT SEMARANG DAN KAKBAH (17 detik)
+Sekarang gunakan koordinat lintang dan bujur Semarang serta Kakbah yang tertera. Bujur Kakbah dikurangi bujur Semarang. Selisihnya sekitar minus tujuh puluh koma lima sembilan enam derajat.
+
+07. [01:22 – 01:41]  DUA KOMPONEN ARAH (19 detik)
+Kita mencari dua komponen arah menuju Kakbah. E mewakili timur dan barat, sedangkan N mewakili utara dan selatan. Rumus pada layar memakai lintang dan selisih bujur. Kita kalikan keduanya dengan enam puluh, sesuai skala rubu.
+
+08. [01:41 – 01:55]  KOMPONEN E: KOSINUS LINTANG KAKBAH (14 detik)
+Mulai dari kosinus lintang Kakbah. Kurangi lintangnya dari sembilan puluh derajat, lalu putar benang ke sudut hasilnya. Baca skala X: lima puluh lima koma delapan lima lima.
+
+09. [01:55 – 02:08]  KOMPONEN E: SIMPAN HASIL (13 detik)
+Geser penanda ke jarak lima puluh lima koma delapan lima lima dari pusat, dalam satuan skala rubu. Angka ini menjadi panjang baru untuk perkalian berikutnya.
+
+10. [02:08 – 02:23]  KOMPONEN E: SINUS SELISIH BUJUR (15 detik)
+Putar benang ke besar selisih bujur, tanpa menggeser penanda. Baca X: lima puluh dua koma enam delapan dua. Selisih bujurnya negatif, jadi catat hasil dengan tanda minus.
+
+11. [02:23 – 02:38]  KOMPONEN N: FAKTOR PERTAMA (15 detik)
+Kembalikan penanda ke enam puluh. Untuk kosinus lintang Semarang, gunakan lagi sudut pelengkap, sekitar delapan puluh tiga derajat. Baca X: lima puluh sembilan koma lima lima empat.
+
+12. [02:38 – 02:53]  KOMPONEN N: SINUS LINTANG KAKBAH (15 detik)
+Geser penanda ke hasil tadi, lalu putar benang ke lintang Kakbah, sekitar dua puluh satu koma empat derajat. Hasil X adalah dua puluh satu koma tujuh lima dua.
+
+13. [02:53 – 03:08]  KOMPONEN N: BAGIAN KEDUA (15 detik)
+Kembalikan penanda ke enam puluh. Putar benang ke besar lintang Semarang, sekitar tujuh derajat. Baca X: tujuh koma tiga nol empat. Karena lintangnya selatan, hasilnya bertanda minus.
+
+14. [03:08 – 03:23]  KOMPONEN N: KOSINUS LINTANG KAKBAH (15 detik)
+Geser penanda ke tujuh koma tiga nol empat. Putar benang ke sudut pelengkap lintang Kakbah. Kini X menjadi enam koma delapan. Tanda minus pada hasil tetap berlaku.
+
+15. [03:23 – 03:38]  KOMPONEN N: KOSINUS SELISIH BUJUR (15 detik)
+Geser penanda ke enam koma delapan. Putar benang ke sudut pelengkap selisih bujur, sekitar sembilan belas koma empat derajat. Hasilnya minus dua koma dua lima sembilan.
+
+16. [03:38 – 03:53]  PENGURANGAN N (15 detik)
+Bagian pertama dikurangi bagian kedua. Dua puluh satu koma tujuh lima dua dikurangi minus dua koma dua lima sembilan, menghasilkan positif dua puluh empat koma nol satu satu.
+
+17. [03:53 – 04:11]  PERPOTONGAN GARIS X DAN Y (18 detik)
+Pada X, tandai lima puluh dua koma enam delapan dua. Pada Y, dua puluh empat koma nol satu satu. Tarik benang melalui perpotongan garis. Busur menunjukkan enam puluh lima koma lima derajat.
+
+18. [04:11 – 04:28]  AZIMUT KIBLAT (17 detik)
+E negatif berarti barat, N positif berarti utara. Kurangi sudut rubu dari tiga ratus enam puluh. Azimut kiblatnya dua ratus sembilan puluh empat derajat, tiga puluh menit, enam detik busur.
+
+19. [04:28 – 04:45]  PRAKTIK LAPANGAN (17 detik)
+Dalam praktik, tentukan dahulu utara sejati, bukan sekadar utara kompas. Dari garis itu, ukur sekitar enam puluh lima koma lima derajat ke arah barat. Ketelitian alat fisik bergantung pada kalibrasi.
+
+20. [04:45 – 04:58]  PENUTUP (13 detik)
+Jadi gerakan benang dan penanda membantu menghitung sinus dan kosinus. Perpotongan dua komponen menghasilkan sudut kiblat. Selamat berlatih bersama SamawatLab.
+
+SELESAI — 04:58

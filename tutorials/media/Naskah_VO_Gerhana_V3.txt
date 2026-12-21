@@ -1,0 +1,51 @@
+NASKAH VOICE-OVER SAMAWATLAB – RUBU MUJAYYAB V3
+Gerhana Matahari dan Bulan
+Dallas · gerhana Matahari 8 April 2024; gerhana Bulan 13–14 Maret 2025 · CDT
+Durasi: 04:05 | 15 adegan
+
+Rekam bagian per adegan. Hanya baca paragraf narasi. Angka detail tersedia pada gambar dan PDF. Sisakan jeda jika selesai lebih awal.
+
+01. [00:00–00:17] Apa peran rubu’ dalam gerhana? (17 detik)
+Gerhana terjadi karena susunan posisi Matahari, Bumi, dan Bulan. Rubu mujayyab membantu perhitungan sudut, tetapi tidak dapat menentukan jam kontak tanpa ephemeris. Kita pelajari kedua jenis gerhana.
+
+02. [00:17–00:33] Latihan sudut: faktor pertama (16 detik)
+Kita mulai dengan latihan perkalian komponen sudut. Letakkan penanda pada enam puluh. Putar benang ke kemiringan ekliptika, dua puluh tiga koma empat lima derajat. Baca X.
+
+03. [00:33–00:47] Latihan sudut: faktor kedua (14 detik)
+Geser penanda ke hasil sebelumnya. Putar benang ke tiga puluh derajat. Angka X sekarang mewakili perkalian dari kedua nilai sinus.
+
+04. [00:47–01:02] Latihan sudut: invers sinus (15 detik)
+Gunakan penanda enam puluh dan cari hasil perkalian tadi pada skala X. Baca sudut pada busur. Ini hanya latihan trigonometri, bukan waktu gerhana.
+
+05. [01:02–01:19] Gerhana Matahari: piringan lokal (17 detik)
+Untuk gerhana Matahari di Dallas, gunakan posisi dan jarak dari pengamat. Radius sudut Matahari dan Bulan diperoleh dari radius fisik masing-masing dibagi jaraknya, lalu diambil inverse sinus.
+
+06. [01:19–01:37] Syarat kontak luar dan dalam (18 detik)
+Kontak luar terjadi saat tepi kedua piringan bersinggungan. Jarak pusat sama dengan jumlah radius. Kontak dalam memakai selisih radius. Gerhana total atau cincin berbeda menurut besar piringan Bulan.
+
+07. [01:37–01:54] Jarak pusat saat maksimum (17 detik)
+Pada maksimum contoh ini, radius sudut Bulan lebih besar dari Matahari. Jarak antara pusat piringan juga kurang dari selisih radius. Karena itu model menghasilkan gerhana total lokal.
+
+08. [01:54–02:11] Peragakan separasi pada rubu’ (17 detik)
+Jarak pusat pada maksimum sangat kecil. Kita peragakan nilainya pada rubu. Skala cetak tidak mampu membaca sudut sekecil ini dengan presisi, sehingga waktu kontak harus dihitung secara digital.
+
+09. [02:11–02:27] Waktu kontak gerhana Matahari (16 detik)
+Setelah menemukan akar kontak luar dan dalam, kita mendapatkan lima waktu pada tabel. Ini hasil model geometris, bukan jadwal resmi. Jangan melihat Matahari langsung melalui rubu.
+
+10. [02:27–02:44] Gerhana Bulan: bayangan Bumi (17 detik)
+Untuk gerhana Bulan, kita hitung arah Bulan terhadap garis anti Matahari. Jarak Bulan diproyeksikan sepanjang dan tegak lurus sumbu bayangan Bumi. Dari sana kita memperoleh jarak pusat.
+
+11. [02:44–03:01] Hitung radius bayangan (17 detik)
+Jarak sepanjang sumbu digunakan untuk menghitung ukuran umbra dan penumbra. Model menggunakan radius efektif Bumi sedikit lebih besar dari radius geometris. Ini pendekatan, bukan bentuk bayangan yang persis.
+
+12. [03:01–03:18] Syarat kontak gerhana Bulan (17 detik)
+Kontak penumbra memakai jumlah radius penumbra dan Bulan. Kontak umbra luar memakai jumlah radius umbra dan Bulan. Kontak total memakai selisih radius umbra dan Bulan.
+
+13. [03:18–03:33] Contoh maksimum gerhana Bulan (15 detik)
+Di maksimum contoh, jarak pusat Bulan lebih kecil daripada radius umbra dikurangi radius Bulan. Ini menunjukkan seluruh piringan Bulan berada di dalam umbra.
+
+14. [03:33–03:49] Waktu kontak gerhana Bulan (16 detik)
+Periksa tanggal pada tabel. Kontak penumbra awal terjadi tanggal tiga belas Maret malam; maksimum dan akhir terjadi tanggal empat belas Maret. Jangan mengabaikan pergantian hari.
+
+15. [03:49–04:05] Kesimpulan: alat dan data bekerja bersama (16 detik)
+Rubu membantu memahami geometri sudut. Untuk kontak gerhana, tetap diperlukan posisi, jarak, dan radius. Gunakan hasil model sebagai bahan belajar, bukan jadwal resmi atau petunjuk keselamatan.

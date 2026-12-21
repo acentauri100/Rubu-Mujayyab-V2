@@ -1,0 +1,60 @@
+NASKAH VOICE-OVER SAMAWATLAB – RUBU MUJAYYAB V3
+Waktu Salat
+Semarang · 20 Desember 2026 · WIB · δ tengah hari DE421
+Durasi: 04:48 | 18 adegan
+
+Rekam bagian per adegan. Hanya baca paragraf narasi. Angka detail tersedia pada gambar dan PDF. Sisakan jeda jika selesai lebih awal.
+
+01. [00:00–00:15] Dari tinggi Matahari ke waktu (15 detik)
+Bagaimana rubu mujayyab membantu menghitung waktu salat? Kita gunakan contoh Semarang, tanggal dua puluh Desember dua ribu dua puluh enam, dengan waktu Indonesia barat.
+
+02. [00:15–00:32] Data astronomi dan kriteria (17 detik)
+Masukkan deklinasi Matahari dan jam tengah hari dari data DE empat dua satu. Kriteria contoh ialah subuh minus dua puluh derajat, isya minus delapan belas, dan asar satu bayangan.
+
+03. [00:32–00:49] Persamaan yang akan dibaca (17 detik)
+Persamaan tinggi memberi tiga angka. A dan B tetap untuk tanggal ini, sementara C berubah menurut tinggi target. Dari selisih C dan A dibagi B, kita memperoleh kosinus sudut waktu.
+
+04. [00:49–01:04] A: sinus lintang (15 detik)
+Pertama hitung A. Letakkan penanda di enam puluh, putar benang ke besar lintang Semarang. Baca X, tujuh koma tiga nol empat. Catat tanda minus.
+
+05. [01:04–01:19] A: kalikan sinus deklinasi (15 detik)
+Geser penanda ke hasil tadi. Putar ke besar deklinasi Matahari. Minus dikalikan minus menjadi positif. Skala X menghasilkan sekitar dua koma sembilan nol empat.
+
+06. [01:19–01:34] B: kosinus lintang (15 detik)
+Sekarang cari B. Untuk membaca kosinus pada skala X, kurangi besar lintang dari sembilan puluh. X menjadi lima puluh sembilan koma lima lima empat.
+
+07. [01:34–01:49] B: kalikan kosinus deklinasi (15 detik)
+Pindahkan penanda ke hasil tadi. Gunakan sudut pelengkap deklinasi. Baca X. Inilah angka B, sekitar lima puluh empat koma enam empat lima.
+
+08. [01:49–02:04] Subuh: hitung C (15 detik)
+Untuk subuh, tinggi Matahari dua puluh derajat di bawah cakrawala. Putar benang ke dua puluh derajat dan baca X. Simpan tanda negatif.
+
+09. [02:04–02:19] Subuh: bentuk rasio (15 detik)
+Sekarang kurangi angka C dengan A, kemudian bagi dengan B. Hasilnya negatif nol koma empat dua sembilan. Tanda negatif berarti sudut waktu lebih besar dari sembilan puluh.
+
+10. [02:19–02:36] Subuh: invers kosinus (17 detik)
+Untuk mendapatkan sudut, cari nilai mutlak rasio pada sumbu Y. Baca sudut akutnya. Karena kosinus semula negatif, kurangkan sudut itu dari seratus delapan puluh derajat.
+
+11. [02:36–02:51] Subuh: ubah sudut menjadi jam (15 detik)
+Bagi sudut waktu dengan lima belas. Karena subuh terjadi sebelum tengah hari, kurangi durasinya dari waktu transit. Hasil rubu sekitar pukul tiga lima puluh empat.
+
+12. [02:51–03:08] Terbit dan Maghrib (17 detik)
+Terbit dan maghrib memakai tinggi pusat Matahari sekitar minus nol koma delapan tiga derajat. Rumusnya sama. Kurangi sudut waktu untuk terbit, tambahkan untuk maghrib.
+
+13. [03:08–03:23] Zuhur: tengah hari (15 detik)
+Zuhur dimulai setelah Matahari melewati meridian atas. Sudut waktu adalah nol. Jam transit tidak harus dua belas tepat. Dalam contoh ini ditambah dua menit.
+
+14. [03:23–03:40] Asar: tinggi Matahari target (17 detik)
+Untuk asar, kita tidak memakai tinggi tetap. Hitung tinggi Matahari tengah hari, lalu tentukan rasio bayangan tengah hari ditambah satu panjang tongkat. Hasilnya adalah tinggi target asar.
+
+15. [03:40–03:57] Asar: kurva pada rubu’ (17 detik)
+Letakkan penanda pada enam puluh kali sinus tinggi tengah hari. Putar benang hingga penanda mencapai kurva asar satu. Busur menunjukkan tinggi target sekitar tiga puluh tujuh koma tujuh derajat.
+
+16. [03:57–04:14] Asar: sudut waktu dan jam (17 detik)
+Dengan tinggi target asar, peroleh angka C dan hitung rasio. Sudut waktunya sekitar lima puluh satu koma delapan derajat. Tambahkan durasinya pada tengah hari. Itulah perkiraan waktu asar.
+
+17. [04:14–04:30] Isya: tinggi −18° (16 detik)
+Isya dihitung dari tinggi minus delapan belas derajat. Ulangi rumus C, rasio, dan inverse kosinus. Tambahkan sudut waktu yang dibagi lima belas ke jam tengah hari.
+
+18. [04:30–04:48] Bandingkan enam waktu (18 detik)
+Inilah perbandingan enam waktu. Selisih kecil muncul karena model rubu menggunakan deklinasi tetap. Waktu digital memakai data Matahari yang berubah; koreksi hanya ditambahkan sesuai pilihan pengguna.

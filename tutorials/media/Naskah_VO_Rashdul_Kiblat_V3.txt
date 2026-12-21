@@ -1,0 +1,51 @@
+NASKAH VOICE-OVER SAMAWATLAB – RUBU MUJAYYAB V3
+Rashdul Kiblat
+Semarang · 3 Februari 2019 · WIB · azimut Kakbah 294,501673°
+Durasi: 03:55 | 15 adegan
+
+Rekam bagian per adegan. Hanya baca paragraf narasi. Angka detail tersedia pada gambar dan PDF. Sisakan jeda jika selesai lebih awal.
+
+01. [00:00–00:16] Bayangan sejajar arah kiblat (16 detik)
+Rashdul kiblat lokal adalah saat garis bayangan tongkat sejajar arah kiblat. Kita gunakan contoh Semarang, tiga Februari dua ribu sembilan belas. Perhatikan dua kemungkinan arah bayangan.
+
+02. [00:16–00:31] Data Matahari dan waktu transit (15 detik)
+Ambil lintang tempat, azimut kiblat, serta deklinasi Matahari saat transit dari data astronomi. Waktu tengah hari contoh adalah pukul sebelas lima puluh dua lewat tiga detik.
+
+03. [00:31–00:49] Dari azimut ke persamaan (18 detik)
+Gunakan komponen timur dan utara Matahari. Kondisi sejajar kiblat menghasilkan persamaan sinus dan kosinus sudut waktu. Kita bentuk tiga koefisien, a, b, dan c, dari data sudut tadi.
+
+04. [00:49–01:04] Koefisien a: kosinus deklinasi (15 detik)
+Mulai dengan kosinus deklinasi. Gunakan sudut pelengkap pada skala X, dengan penanda di enam puluh. Hasilnya menjadi panjang penanda pada perkalian berikutnya.
+
+05. [01:04–01:20] Koefisien a: kosinus kiblat (16 detik)
+Geser penanda ke hasil tadi. Putar ke sudut pelengkap dari azimut yang telah dilipat. Berikan tanda minus sesuai rumus. Ini menghasilkan koefisien a berskala enam puluh.
+
+06. [01:20–01:35] Koefisien b: sinus lintang (15 detik)
+Untuk b, gunakan kembali kosinus deklinasi yang telah dibentuk. Kalikan dengan sinus lintang Semarang. Karena lintangnya selatan, simpan tanda negatif.
+
+07. [01:35–01:50] Koefisien b: sinus kiblat (15 detik)
+Pindahkan penanda ke nilai mutlak hasil sebelumnya. Kalikan dengan sinus azimut kiblat. Kedua faktor bertanda negatif, sehingga koefisien b menjadi positif.
+
+08. [01:50–02:04] Koefisien c: sinus deklinasi (14 detik)
+Untuk c, mulai lagi dari enam puluh. Baca sinus deklinasi. Karena deklinasi Matahari negatif, hasil pembacaan dicatat dengan tanda minus.
+
+09. [02:04–02:19] Koefisien c: kosinus lintang (15 detik)
+Geser penanda ke hasil sinus deklinasi. Baca kosinus lintang melalui sudut pelengkap. Nilai negatif tetap berlaku; hasil ini menjadi panjang penanda baru.
+
+10. [02:19–02:33] Koefisien c: sinus kiblat (14 detik)
+Terakhir untuk c, kalikan hasil tadi dengan sinus azimut kiblat. Simpan tanda aljabar di kertas. Hasil koefisien c positif.
+
+11. [02:33–02:50] Gabungkan koefisien (17 detik)
+Setelah tiga koefisien diperoleh, hitung panjang gabungan dari a dan b, kemudian sudut fasenya. Pembagian c dengan panjang gabungan menghasilkan rasio sinus untuk mencari sudut waktu.
+
+12. [02:50–03:05] Cari sudut bantu (15 detik)
+Cari nilai rasio dikali enam puluh pada skala X, dengan penanda di ujung. Busur menunjukkan sudut bantu sekitar tiga puluh delapan koma sembilan derajat.
+
+13. [03:05–03:22] Pilih cabang sudut waktu (17 detik)
+Ada dua kemungkinan sudut. Uji masing-masing dengan persamaan tinggi Matahari. Tolak cabang malam karena tidak menghasilkan bayangan Matahari. Pilih cabang kedua, sebelum tengah hari.
+
+14. [03:22–03:39] Ubah sudut waktu ke WIB (17 detik)
+Bagi sudut waktu dengan lima belas, lalu gunakan tandanya untuk mengoreksi jam transit. Rubu memberi pukul sepuluh enam belas lewat dua puluh tiga detik. Data dinamis sedikit berbeda.
+
+15. [03:39–03:55] Praktik dengan tongkat (16 detik)
+Pada waktu yang diperoleh, tegakkan tongkat sepuluh sentimeter di bidang rata. Bayangannya sekitar empat koma tujuh sentimeter. Tandai arah garis bayangan. Pada contoh ini bayangan menuju kiblat.
